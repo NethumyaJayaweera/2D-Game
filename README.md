@@ -15,7 +15,7 @@
 
 ### 🎥 2D Game Demo
 
-https://github.com/NethumyaJayaweera/2D-Game/blob/main/2D%20Game%20demo.mp4?raw=true
+https://github.com/NethumyaJayaweera/2D-Game/raw/main/2D%20Game%20Demo.mp4
 
 ---
 
